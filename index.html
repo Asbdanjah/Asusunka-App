@@ -693,4 +693,37 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2026 YDZ LABS LIMITED. All rights reserved. &nbsp;|&nbsp; RC:
+      <p>&copy; 2026 YDZ LABS LIMITED. All rights reserved. &nbsp;|&nbsp; RC: 7587128 &nbsp;|&nbsp; Registered in Nigeria.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== SIMPLE SPA ROUTER ==================== -->
+  <script>
+    function showPage(pageId) {
+      // Hide all pages
+      document.querySelectorAll('.page').forEach(function(page) {
+        page.classList.add('hidden');
+      });
+      // Show the selected page
+      var target = document.getElementById('page-' + pageId);
+      if (target) {
+        target.classList.remove('hidden');
+      }
+      // Update nav active state
+      document.querySelectorAll('.nav-links a').forEach(function(link) {
+        link.classList.remove('active');
+      });
+      var navLink = document.getElementById('nav-' + pageId);
+      if (navLink) {
+        navLink.classList.add('active');
+      }
+      // Scroll to top
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Set default page on load
+    showPage('home');
+  </script>
+
+</body>
+</html>
